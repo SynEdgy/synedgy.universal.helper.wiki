@@ -1,0 +1,1 @@
+Welcome to the synedgy.universal.helper wiki!
