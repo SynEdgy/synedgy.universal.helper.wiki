@@ -17,11 +17,16 @@ resource exists (New-PSUScript, keyed by <Module>\<Command>) and registers the
 corresponding AI tool (New-PSUAiTool).
 Unlike Import-PSUEndpoint, which builds an
 inline wrapper scriptblock for New-PSUEndpoint, New-PSUAiTool requires an existing
-Script resource referenced by its ScriptFullPath, so this function always
-(re-)declares that backing script alongside the AI tool.
-Both New-PSUScript and
-New-PSUAiTool are idempotent when called repeatedly with the same identity, which
-is safe since PSU resource declaration files are re-executed on every config
+Script resource referenced by its ScriptFullPath.
+The backing script is only
+created when one doesn't already exist for that identity -- if it was already
+explicitly declared elsewhere (e.g.
+scripts.ps1) with more specific settings
+(Role, Timeout, Tags, etc.), that declaration is left untouched rather than
+being overwritten by this bare-bones one on every config reload.
+New-PSUAiTool
+itself is idempotent when called repeatedly with the same identity, which is
+safe since PSU resource declaration files are re-executed on every config
 reload.
 
 ## EXAMPLES
