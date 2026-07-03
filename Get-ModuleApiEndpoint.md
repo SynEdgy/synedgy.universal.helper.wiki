@@ -1,0 +1,113 @@
+# Get-ModuleApiEndpoint
+
+## SYNOPSIS
+Retrieves the API endpoint for the current module.
+
+## SYNTAX
+
+```
+Get-ModuleApiEndpoint [[-Module] <ModuleSpecification>] [[-LogLevel] <String[]>] [[-Environment] <String>]
+ [-Authentication] [[-ApiPrefix] <String>] [<CommonParameters>]
+```
+
+## DESCRIPTION
+This function retrieves the API endpoint metadata for a specified service by getting the public functions of the module.
+
+## EXAMPLES
+
+### EXAMPLE 1
+```
+Get-ModuleApiEndpoint
+```
+
+## PARAMETERS
+
+### -ApiPrefix
+{{ Fill ApiPrefix Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Authentication
+{{ Fill Authentication Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Environment
+{{ Fill Environment Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -LogLevel
+{{ Fill LogLevel Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Module
+{{ Fill Module Description }}
+
+```yaml
+Type: ModuleSpecification
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+### System.Collections.IDictionary
+## NOTES
+
+## RELATED LINKS
+
+
+
