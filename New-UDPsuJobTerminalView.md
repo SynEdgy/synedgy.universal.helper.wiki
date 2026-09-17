@@ -18,8 +18,11 @@ Displays job output in a terminal-style window.
 The terminal content panel is a
 New-UDDynamic that refreshes on demand via a button click, fetching the latest
 output from Get-PSUJobOutput each time.
-The structured events tab and status bar
-are rendered once from the initial fetch at page load.
+If a refresh runspace cannot fetch live
+output, the component renders JobOutputSnapshot instead and displays the fetch
+error rather than showing a blank terminal.
+The structured events tab and status
+bar are rendered once from the initial fetch at page load.
 
 Uses private helpers from synedgy.universal.helper: ConvertFrom-PsuJobOutputEntry,
 Convert-AnsiToHtml, Convert-PlainTextToHtml.
@@ -182,9 +185,8 @@ Accept wildcard characters: False
 ```
 
 ### -JobOutputSnapshot
-Pre-fetched job output records used as initial data for the structured table
-and status bar.
-The terminal dynamic performs its own live fetch.
+Pre-fetched job output records used as fallback data for the terminal and
+structured views when their live refresh runspace cannot retrieve output.
 
 ```yaml
 Type: Object[]
