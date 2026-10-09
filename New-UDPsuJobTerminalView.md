@@ -49,10 +49,9 @@ New-UDPsuJobTerminalView -JobId 10494 -HideLineNumbers -HideTimestamps
 ## PARAMETERS
 
 ### -AppToken
-PSU app token used to call Get-PSUJobOutput.
-If omitted, the call is made without
-an explicit token (suitable when running inside the PSU dashboard with an ambient
-connection).
+PSU app token used with UniversalServerUrl to call Get-PSUJobOutput through the
+Management API.
+It is not used when UniversalServerUrl is omitted.
 
 ```yaml
 Type: String
@@ -252,9 +251,9 @@ Accept wildcard characters: False
 ```
 
 ### -UniversalServerUrl
-PSU server URL for Get-PSUJobOutput.
-Defaults to UniversalServerUrl from module
-config (via Get-ModuleConfig, when available), then http://localhost:5000.
+PSU server URL passed to Get-PSUJobOutput as ComputerName.
+When omitted,
+Get-PSUJobOutput is called with Integrated.
 
 ```yaml
 Type: String
