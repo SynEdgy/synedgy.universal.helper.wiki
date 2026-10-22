@@ -11,7 +11,8 @@ Get-ModuleApiEndpoint [[-Module] <ModuleSpecification>] [[-LogLevel] <String[]>]
 ```
 
 ## DESCRIPTION
-This function retrieves the API endpoint metadata for a specified service by getting the public functions of the module.
+Imports the specified module into the current runspace, then retrieves API endpoint
+metadata from its exported public functions.
 
 ## EXAMPLES
 
