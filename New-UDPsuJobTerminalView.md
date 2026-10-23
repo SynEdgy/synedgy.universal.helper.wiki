@@ -9,8 +9,8 @@ Renders a terminal-style view for a PowerShell Universal job.
 New-UDPsuJobTerminalView [-JobId] <Int64> [[-AppToken] <String>] [[-UniversalServerUrl] <String>]
  [[-MaxRows] <Int32>] [-IncludeStructuredTable] [[-JobStatus] <String>] [[-JobOutputSnapshot] <Object[]>]
  [[-ElementId] <String>] [[-AutoRefreshInterval] <Int32>] [[-Theme] <String>] [[-CustomCss] <String>]
- [-HideLineNumbers] [-HideTimestamps] [-WhatIf] [-Confirm]
- [<CommonParameters>]
+ [-HideLineNumbers] [-HideTimestamps] [[-Language] <String>] [[-DefaultUILanguage] <String>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -96,6 +96,22 @@ Aliases:
 Required: False
 Position: 10
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -DefaultUILanguage
+Module-configured default language used before the mandatory English
+fallback.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 12
+Default value: En
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -210,6 +226,22 @@ Aliases:
 Required: False
 Position: 5
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Language
+Requested language for the component-owned job-terminal resource.
+Defaults to English for backward compatibility.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 11
+Default value: En
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

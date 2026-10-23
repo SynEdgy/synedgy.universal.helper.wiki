@@ -7,6 +7,7 @@ Renders a summary header card for a PowerShell Universal job.
 
 ```
 New-UDPsuJobHeader [-Job] <Object> [[-ElementId] <String>] [[-Theme] <String>] [[-CustomCss] <String>]
+ [[-Language] <String>] [[-DefaultUILanguage] <String>] 
  [<CommonParameters>]
 ```
 
@@ -67,6 +68,22 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -DefaultUILanguage
+Module-configured default language used before the mandatory English
+fallback.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 6
+Default value: En
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -ElementId
 Root element id, used to scope the theme CSS to this instance.
 Defaults
@@ -97,6 +114,23 @@ Aliases:
 Required: True
 Position: 1
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Language
+Requested language for the component-owned job-header resource.
+Defaults
+to English for backward compatibility.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
+Default value: En
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
