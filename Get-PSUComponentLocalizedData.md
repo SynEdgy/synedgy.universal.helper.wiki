@@ -21,13 +21,13 @@ module's existing runspace cache and an optional shared cache.
 
 ### EXAMPLE 1
 ```
-$parameters = @{
+$psuConfigAddUserButtonStringsParameters = @{
     Name              = 'PSUConfig.AddUserButton'
     Language          = 'fr-CH'
     DefaultUILanguage = 'en'
     Cache             = $Cache:PSULocalization
 }
-$strings = Get-PSUComponentLocalizedData @parameters
+$psuConfigAddUserButtonStrings = Get-PSUComponentLocalizedData @psuConfigAddUserButtonStringsParameters
 ```
 
 Gets the best available component strings and uses the shared cache
