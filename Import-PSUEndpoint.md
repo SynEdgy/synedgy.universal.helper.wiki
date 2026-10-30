@@ -7,7 +7,7 @@
 
 ```
 Import-PSUEndpoint [[-Module] <ModuleSpecification>] [[-Environment] <String>] [[-ApiPrefix] <String>]
- [[-Documentation] <String>] [-Authentication] [[-LogLevel] <String[]>] 
+ [[-Documentation] <String>] [-Authentication] [[-Role] <String[]>] [[-LogLevel] <String[]>]
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
@@ -95,7 +95,7 @@ Aliases:
 Accepted values: Information, Debug, Verbose
 
 Required: False
-Position: 4
+Position: 5
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -111,6 +111,21 @@ Aliases:
 
 Required: False
 Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Role
+{{ Fill Role Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

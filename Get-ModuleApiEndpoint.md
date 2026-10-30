@@ -7,7 +7,8 @@ Retrieves the API endpoint for the current module.
 
 ```
 Get-ModuleApiEndpoint [[-Module] <ModuleSpecification>] [[-LogLevel] <String[]>] [[-Environment] <String>]
- [-Authentication] [[-ApiPrefix] <String>] [<CommonParameters>]
+ [-Authentication] [[-ApiPrefix] <String>] [[-Documentation] <String>] [[-Role] <String[]>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -53,6 +54,21 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Documentation
+{{ Fill Documentation Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Environment
 {{ Fill Environment Description }}
 
@@ -93,6 +109,21 @@ Aliases:
 
 Required: False
 Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Role
+{{ Fill Role Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 6
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
